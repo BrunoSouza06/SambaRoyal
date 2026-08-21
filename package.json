@@ -1,0 +1,19 @@
+{
+  "name": "samba-royal-salute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Samba Royal Salute / Samba Clash - 2D Web Local Multiplayer RTS Game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
